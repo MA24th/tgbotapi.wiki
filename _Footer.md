@@ -1,1 +1,1 @@
-- [Writing your first bot](#Writing_your_first_bot)
+- [Writing your first bot](#Writing-your-first-bot)
