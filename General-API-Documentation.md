@@ -38,7 +38,7 @@ TBot supports the following filters:
 |func|a function (lambda or function reference)|`True` if the lambda or function reference returns `True`
 
 Here are some examples of using the filters and handlers:
-- Message handlers
+- Message handler
 ```python
 import tgbotapi
 bot = tgbotapi.TBot("TOKEN")
@@ -79,38 +79,38 @@ def send_something(message):
     pass
 ```
 
-- Edited Message handlers
+- Edited Message handler
 ```python
-# same as Message handlers
+# same as a Message handler
 ```
 
-- channel_post_handler
+- Channel Post handler
 ```python
-# same as Message handlers
+# same as a Message handler
 ```
 
-- edited_channel_post_handler
+- Edited Channel Post handler
 ```python
-# same as Message handlers
+# same as a Message handler
 ```
 
 - Callback Query Handler
 ```python
-# You can get `callback_query` in update object. In tgbotapi use `callback_query_handler` to process callback_querys.
+# You can get `callback_query` in the update object. In tgbotapi use `callback_query_handler` to process callback_querys.
 
 @bot.callback_query_handler(func=lambda call: True)
 def  test_callback(call):
     logger.info(call)
 ```
 
--- Poll handlers
+-- Poll handler
 ```python
-# same as Message handlers
+# same as a Message handler
 ```
 
--- Poll Answer handlers
+-- Poll Answer handler
 ```python
-# same as Message handlers
+# same as a Message handler
 ```
 
 **Important: all handlers are tested in the order in which they were declared**
