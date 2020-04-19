@@ -1,4 +1,5 @@
 - [Home](#home)
 - [Writing your first bot](#Writing-your-first-bot)
 - [General API Documentation](#General-API-Documentation)
-  -[Advanced use of the API](#Advanced-use-of-the-API)
+- [General use of the API](#General-use-of-the-API)
+- [Advanced use of the API](#Advanced-use-of-the-API)
