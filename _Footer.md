@@ -1,1 +1,2 @@
+- [Home](#home)
 - [Writing your first bot](#Writing-your-first-bot)
