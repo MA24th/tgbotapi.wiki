@@ -13,5 +13,5 @@ You can use some types in one function. Example:
 
 All [API methods](https://core.telegram.org/bots/api#available-methods) are located in the TBot class. They are renamed to follow common Python naming conventions. E.g. `getMe` is renamed to `get_me` and `sendMessage` to `send_message`.
 
-- [General use of the API](#General-use-of-the-API)
-- [Advanced use of the API](#Advanced-use-of-the-API)
+- [Framework General Guide](#Framework-General-Guide)
+- [Framework Advance Guide](#Framework-Advance-Guide)
