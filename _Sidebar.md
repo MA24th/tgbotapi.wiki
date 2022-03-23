@@ -1,5 +1,0 @@
-- [Home](https://github.com/MA24th/tgbotapi/wiki)
-- [Writing Your First Bot](https://github.com/MA24th/tgbotapi/wiki/Writing-your-first-bot)
-- [Framework Documentation](https://github.com/MA24th/tgbotapi/wiki/Framework-Documentation)
-- [Framework General Guide](https://github.com/MA24th/tgbotapi/wiki/Framework-General-Guide)
-- [Framework Advanced Guide](https://github.com/MA24th/tgbotapi/wiki/Framework-Advance-Guide)
